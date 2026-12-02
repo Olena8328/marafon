@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новорічний Марафон Бажань · 22–26 грудня · Олена Виноградська</title>
+<meta name="description" content="5 днів у Telegram: почути свої справжні бажання, прибрати внутрішні блоки і скласти покроковий план на 2027 рік. Участь 9 €.">
+<meta property="og:title" content="Новорічний Марафон Бажань · 22–26 грудня">
+<meta property="og:description" content="5 днів, щоб почути свої справжні бажання, прибрати внутрішні блоки і скласти план на 2027. Участь 9 €.">
+<meta property="og:image" content="hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#0F1A2E;--bg2:#142038;--card:#17243D;--line:#2A3A5C;--txt:#F4EFE6;--mut:#B9C1D0;--gold:#E6C27A;--coral:#F47C6C;--ink:#1A1220}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3,p{margin:0}
+a{color:var(--gold)}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.s{padding:80px 0}
+.alt{background:var(--bg2)}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
+.h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(34px,5vw,48px);line-height:1.1;margin-bottom:28px}
+.eb{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.mut{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 36px;border-radius:999px;background:var(--gold);color:var(--ink);font:700 18px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.btn.coral{background:var(--coral)}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--gold)}
+.pill{display:inline-block;padding:8px 24px;border-radius:999px;background:var(--coral);color:var(--ink);font-weight:700;font-size:20px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border-radius:20px;padding:26px}
+.hero{padding:56px 0 72px;background:radial-gradient(ellipse at 70% 0%,#22335A 0%,var(--bg) 65%)}
+.hero .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:44px;align-items:center}
+.hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(52px,8vw,84px);line-height:1}
+.hero h1 em{color:var(--gold)}
+.photo{width:100%;border-radius:28px;display:block;object-fit:cover}
+.day{display:flex;flex-wrap:wrap;gap:8px 24px;padding:24px;border-radius:20px;background:var(--card)}
+.day .n{flex:0 0 110px;font-family:'Cormorant Garamond',serif;font-size:36px;line-height:1;color:var(--gold)}
+.day div{flex:1 1 380px}
+.day h3{font-size:19px;margin-bottom:4px}
+ul.ck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+ul.ck li{padding-left:30px;position:relative}
+ul.ck li:before{content:"";position:absolute;left:4px;top:9px;width:12px;height:7px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:44px;align-items:start}
+.quote{font-size:16px}
+.quote p+p{margin-top:10px}
+.reg{background:radial-gradient(ellipse at 50% 100%,#22335A 0%,var(--bg) 70%)}
+.box{max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--gold);border-radius:28px;padding:36px 28px}
+.price{font-family:'Cormorant Garamond',serif;font-size:80px;line-height:1;color:var(--gold)}
+label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
+input[type=text],input[type=email]{width:100%;min-height:52px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:#0F1A2E;color:var(--txt);font:16px Manrope,sans-serif}
+input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.hint{font-size:13px;color:var(--mut);margin-top:4px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--mut)}
+.agree input{margin-top:4px;width:18px;height:18px}
+.steps{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.step{display:flex;gap:16px;align-items:flex-start;padding:18px;border-radius:16px;background:#0F1A2E}
+.step b.n{flex:0 0 36px;height:36px;border-radius:50%;background:var(--gold);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.err{color:#FF9B8F;font-size:14px;margin-top:10px}
+.faq{border-bottom:1px solid var(--line);padding:18px 0}
+.faq h3{font-size:18px;margin-bottom:6px}
+footer{padding:36px 0;text-align:center;color:#8E99AE;font-size:14px;border-top:1px solid #22335A}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="w">
+<div style="display:flex;flex-direction:column;gap:22px;align-items:flex-start">
+<div class="eb" style="margin:0">Онлайн-марафон у Telegram · 5 днів</div>
+<h1>Новорічний<br><em>Марафон Бажань</em></h1>
+<span class="pill">22–26 грудня</span>
+<p style="font-size:20px;color:#D9DEE8;max-width:520px">Твій шлях від «я хочу, але…» до «я роблю і отримую результат». Почути свої справжні бажання, прибрати внутрішні блоки і перетворити мрію на чітку ціль на 2027 рік.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+<a class="btn" href="#reg">Зареєструватися</a>
+<span class="mut">Участь — <b style="color:var(--txt)">9 €</b></span>
+</div>
+</div>
+<img class="photo" src="hero.jpg" alt="Олена Виноградська, ведуча марафону" style="aspect-ratio:4/5;object-position:50% 20%">
+</div>
+</header>
+
+<section class="s">
+<div class="w">
+<h2 class="h2" style="text-align:center">Цей марафон для тебе, якщо ти</h2>
+<div class="grid">
+<div class="card">хочеш жити не «як треба», а так, як резонує всередині</div>
+<div class="card">відчуваєш, що застрягла між бажанням і дією</div>
+<div class="card">прагнеш ясності, радості й внутрішнього натхнення</div>
+<div class="card">хочеш закінчити рік зі станом сили, а не виснаження</div>
+</div>
+<p class="serif" style="text-align:center;font-style:italic;font-size:28px;color:var(--gold);margin-top:36px">Багато хочеш, але рік за роком приходиш у ту саму точку? Тоді ти за адресою.</p>
+</div>
+</section>
+
+<section class="s alt">
+<div class="w">
+<div style="text-align:center;margin-bottom:32px">
+<h2 class="h2" style="margin-bottom:10px">Програма: 5 днів</h2>
+<p class="mut">Щодня — аудіоподкаст, відео-кружечок і практика. Без магічного мислення, з конкретними психологічними інструментами.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="day"><span class="n">День 1</span><div><h3>Бажання, цілі, наміри</h3><p class="mut">Чому бажання не здійснюються і звідки береться заборона хотіти. Практика «100 бажань» — без цензури й логіки.</p></div></div>
+<div class="day"><span class="n">День 2</span><div><h3>Моє чи нав'язане?</h3><p class="mut">Як відрізнити справжнє бажання від соціального «треба» і компенсації. Перевірка списку через тіло й емоції, 3 цілі для здоров'я, стосунків і грошей.</p></div></div>
+<div class="day"><span class="n">День 3</span><div><h3>Вторинні вигоди</h3><p class="mut">Найглибший день: що всередині боїться, що бажання здійсниться. Діагностика вторинних вигод і діалог «Я, яка хоче ↔ Я, яка боїться».</p></div></div>
+<div class="day"><span class="n">День 4</span><div><h3>Від мрії до цілі</h3><p class="mut">Розпаковка бажань: що насправді стоїть за мрією. Внутрішня дитина мріє, внутрішній дорослий діє — формулюємо цілі й перші 3–5 реальних кроків.</p></div></div>
+<div class="day"><span class="n">День 5</span><div><h3>Дії та план на рік</h3><p class="mut">Матриця цілей по 8 сферах життя, пріоритети, порядок у голові та просторі. Виходиш із покроковим планом на 2027.</p></div></div>
+<div class="day" style="background:transparent;border:1px solid var(--gold)"><span class="n">Фінал</span><div><h3>Прямий ефір Q&amp;A</h3><p class="mut">Відповіді на твої питання: «я нічого не відчуваю», «боюсь загадувати», «все роблю правильно, але не виходить».</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="s">
+<div class="w two">
+<div>
+<h2 class="h2">Що ти отримаєш</h2>
+<ul class="ck">
+<li>5 глибоких аудіоподкастів з практиками</li>
+<li>Практику «100 бажань»</li>
+<li>Діагностику вторинних вигод</li>
+<li>Вправи на перевірку істинності бажань</li>
+<li>Матрицю цілей і покроковий план на 2027 рік</li>
+<li>Закрите жіноче ком'юніті та підтримку</li>
+<li>Прямий ефір із відповідями на питання</li>
+</ul>
+</div>
+<div>
+<h2 class="h2">Після марафону ти</h2>
+<ul class="ck">
+<li>зрозумієш, чому бажання не виконувались раніше</li>
+<li>побачиш, що блокує саме тебе</li>
+<li>відкриєш справжні мрії та внутрішню сміливість</li>
+<li>зробиш конкретні кроки, а не просто загадаєш</li>
+<li>повернеш собі стан натхнення і віри в себе</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="s alt">
+<div class="w two" style="align-items:center">
+<img class="photo" src="author.jpg" alt="Олена Виноградська, практичний психолог" style="aspect-ratio:4/5;object-position:50% 15%;max-width:440px">
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="eb" style="margin:0">Ведуча марафону</div>
+<h2 class="h2" style="margin:0">Олена Виноградська</h2>
+<p>Практичний психолог, освіта в міжнародній школі Expert. 3 роки практики, 50+ клієнтів і близько 300 проведених консультацій.</p>
+<p class="mut">Провела 2 семиденні марафони, виступала наживо, брала участь у жіночих клубах і психологічних ком'юніті, працювала з групами до 40 учасниць.</p>
+<p class="mut">Працюю з бажаннями, самоцінністю, повторюваними сценаріями та внутрішнім дозволом жити і хотіти більше.</p>
+</div>
+</div>
+</section>
+
+<section class="s">
+<div class="w">
+<h2 class="h2" style="text-align:center">Що кажуть клієнтки</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div class="card quote"><p>«Ти допомогла мені подивитися на ситуацію зі сторони, перестати в ній крутитися і більш усвідомлено дивитися на процеси, а не виключно на травми».</p></div>
+<div class="card quote"><p>«Леночка, дуже задоволена консультацією з вами. Ви дуже тонко відчули мою ситуацію і розібрали по полочкам.</p><p>Після розбору зрозуміла вектор своєї роботи, а головне — з'явилося бажання діяти і зникла агресія до ситуації».</p></div>
+</div>
+</div>
+</section>
+
+<section class="s reg" id="reg">
+<div class="w">
+<h2 class="h2" style="text-align:center">Займи своє місце</h2>
+<div class="box">
+<div style="text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">
+<div class="mut">5 днів · подкасти · практики · ефір · ком'юніті</div>
+<div class="price">9 €</div>
+</div>
+
+<form id="regForm" novalidate>
+<label for="f-name">Ім'я</label>
+<input type="text" id="f-name" name="name" autocomplete="given-name" required>
+<label for="f-tg">Нік у Telegram</label>
+<input type="text" id="f-tg" name="telegram" placeholder="@nickname" autocomplete="off" required>
+<div class="hint">Telegram → Налаштування → Ім'я користувача</div>
+<label for="f-mail">Email</label>
+<input type="email" id="f-mail" name="email" autocomplete="email" required>
+<label class="agree"><input type="checkbox" id="f-ok" required> Погоджуюсь на обробку моїх даних для участі в марафоні</label>
+<div class="err" id="err" hidden></div>
+<div style="text-align:center;margin-top:24px"><button class="btn coral" type="submit" id="sendBtn">Зареєструватися</button></div>
+</form>
+
+<div id="next" hidden>
+<p style="text-align:center;font-size:20px;margin:18px 0 8px">Дякую, <span id="who"></span>! Залишилось два кроки:</p>
+<div class="steps">
+<div class="step"><b class="n">1</b><div><p style="font-weight:700">Оплати 9 € через PayPal</p><p class="mut" style="font-size:15px">У примітці до платежу вкажи свій нік у Telegram.</p><a class="btn" id="payBtn" href="https://paypal.me/OlenaVynohradska/9EUR" target="_blank" rel="noopener" style="margin-top:12px">Оплатити 9 €</a></div></div>
+<div class="step"><b class="n">2</b><div><p style="font-weight:700">Надішли запит у групу марафону</p><p class="mut" style="font-size:15px">Я перевірю оплату й підтверджу запит, зазвичай протягом кількох годин.</p><a class="btn ghost" id="tgBtn" href="#" target="_blank" rel="noopener" style="margin-top:12px">Перейти в Telegram-групу</a></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="s">
+<div class="w" style="max-width:760px">
+<h2 class="h2" style="text-align:center">Питання</h2>
+<div class="faq"><h3>Скільки часу потрібно щодня?</h3><p class="mut">Подкаст — 10–15 хвилин, практика — від 30 хвилин. Все виконуєш у своєму темпі.</p></div>
+<div class="faq"><h3>Що, якщо я не встигну через свята?</h3><p class="mut">Матеріали залишаються в групі, до них можна повернутися пізніше.</p></div>
+<div class="faq"><h3>Чи обов'язково ділитися в чаті?</h3><p class="mut">Ні. Участь повністю добровільна: ти сама вирішуєш, які завдання виконувати і чим ділитися.</p></div>
+<div class="faq"><h3>Я оплатила, а запит ще не підтвердили</h3><p class="mut">Напиши мені в Instagram <a href="https://www.instagram.com/vinogradskaia_e/">@vinogradskaia_e</a> — розберемося.</p></div>
+</div>
+</section>
+
+<footer><div class="w">© Олена Виноградська · <a href="https://www.instagram.com/vinogradskaia_e/">Instagram @vinogradskaia_e</a></div></footer>
+
+<script>
+/* ===== НАЛАШТУВАННЯ: змініть ці два рядки ===== */
+var FORM_EMAIL = "vinogradskaya_83@ukr.net";            // сюди приходитимуть реєстрації
+var TG_JOIN_LINK = "https://t.me/+NG60Y6xY5YAwNDE6";     // запрошення з «Заявками на вступ»
+/* ============================================ */
+
+document.getElementById('tgBtn').href = TG_JOIN_LINK;
+var form = document.getElementById('regForm'), err = document.getElementById('err');
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var el = form.elements;
+  var name = el['name'].value.trim(), tg = el['telegram'].value.trim().replace(/^@?/, '@'), mail = el['email'].value.trim();
+  var msg = '';
+  if (!name) msg = "Вкажи, будь ласка, ім'я.";
+  else if (!/^@[A-Za-z0-9_]{5,32}$/.test(tg)) msg = 'Нік у Telegram має бути латиницею, від 5 символів, наприклад @olena_v.';
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) msg = 'Перевір email.';
+  else if (!document.getElementById('f-ok').checked) msg = 'Постав, будь ласка, галочку згоди.';
+  if (msg) { err.textContent = msg; err.hidden = false; return; }
+  err.hidden = true;
+  var btn = document.getElementById('sendBtn'); btn.disabled = true; btn.textContent = 'Надсилаю…';
+  var done = function () {
+    document.getElementById('who').textContent = name;
+    form.hidden = true; document.getElementById('next').hidden = false;
+    document.getElementById('next').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+  fetch('https://formsubmit.co/ajax/' + FORM_EMAIL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({ "Ім'я": name, "Telegram": tg, "Email": mail, _subject: 'Марафон бажань: ' + name + ' ' + tg, _template: 'table' })
+  }).then(done, done);
+});
+</script>
+</body>
+</html>
